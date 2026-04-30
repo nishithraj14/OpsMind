@@ -21,6 +21,14 @@
 - [Dashboard](#dashboard)
 
 ---
+<img width="1902" height="974" alt="Recording2026-05-01004058-ezgif com-optimize" src="https://github.com/user-attachments/assets/2a5a8a77-1a84-4319-91a1-da2a6151f865" />
+
+<img width="1914" height="836" alt="Screenshot 2026-05-01 005054" src="https://github.com/user-attachments/assets/d7948172-22ad-46a8-ae94-dce3d9ce8505" />
+
+<img width="1915" height="898" alt="Screenshot 2026-05-01 005228" src="https://github.com/user-attachments/assets/8b2437dc-2e37-4701-833e-8f2371b2acb0" />
+
+
+
 
 ## Overview
 
