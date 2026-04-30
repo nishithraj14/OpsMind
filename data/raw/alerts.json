@@ -1,0 +1,652 @@
+[
+  {
+    "alert_id": "ALERT_INC_001",
+    "type": "HighCPU",
+    "metric": "cpu",
+    "operator": ">",
+    "threshold_value": 85,
+    "service": "orders-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_002",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "api-gateway",
+    "severity": "critical",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_003",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "cache-service",
+    "severity": "critical",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_004",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_005",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "cache-service",
+    "severity": "warning",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_006",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "api-gateway",
+    "severity": "warning",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_007",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "auth-service",
+    "severity": "warning",
+    "possible_causes": [
+      "auth_failure",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_008",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "payments-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_009",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "db-service",
+    "severity": "critical",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_010",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "auth-service",
+    "severity": "warning",
+    "possible_causes": [
+      "auth_failure",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_011",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "db-service",
+    "severity": "critical",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_012",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "payments-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_013",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "api-gateway",
+    "severity": "critical",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_014",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "cache-service",
+    "severity": "critical",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_015",
+    "type": "HighCPU",
+    "metric": "cpu",
+    "operator": ">",
+    "threshold_value": 85,
+    "service": "cache-service",
+    "severity": "critical",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_016",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "payments-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_017",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "api-gateway",
+    "severity": "critical",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_018",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_019",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "payments-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_020",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_021",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_022",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "payments-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_023",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "cache-service",
+    "severity": "warning",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_024",
+    "type": "HighCPU",
+    "metric": "cpu",
+    "operator": ">",
+    "threshold_value": 85,
+    "service": "orders-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_025",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "orders-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_026",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "cache-service",
+    "severity": "warning",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_027",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "orders-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_028",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_029",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "api-gateway",
+    "severity": "warning",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_030",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "payments-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_031",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_032",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "payments-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_033",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "payments-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_034",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "api-gateway",
+    "severity": "warning",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_035",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "api-gateway",
+    "severity": "critical",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_036",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "cache-service",
+    "severity": "warning",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_037",
+    "type": "HighCPU",
+    "metric": "cpu",
+    "operator": ">",
+    "threshold_value": 85,
+    "service": "cache-service",
+    "severity": "critical",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_038",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "api-gateway",
+    "severity": "warning",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_039",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "orders-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_040",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "auth-service",
+    "severity": "warning",
+    "possible_causes": [
+      "auth_failure",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_041",
+    "type": "HighCPU",
+    "metric": "cpu",
+    "operator": ">",
+    "threshold_value": 85,
+    "service": "payments-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_042",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_043",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "cache-service",
+    "severity": "warning",
+    "possible_causes": [
+      "eviction",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_044",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "payments-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "transaction_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_045",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "orders-service",
+    "severity": "critical",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_046",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "auth-service",
+    "severity": "critical",
+    "possible_causes": [
+      "auth_failure",
+      "memory_issue"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_047",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "db-service",
+    "severity": "warning",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_048",
+    "type": "ErrorSpike",
+    "metric": "error_rate",
+    "operator": ">",
+    "threshold_value": 5,
+    "service": "api-gateway",
+    "severity": "warning",
+    "possible_causes": [
+      "rate_limit",
+      "upstream_failure"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_049",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "orders-service",
+    "severity": "warning",
+    "possible_causes": [
+      "db_issue",
+      "queue_delay"
+    ]
+  },
+  {
+    "alert_id": "ALERT_INC_050",
+    "type": "HighLatency",
+    "metric": "latency_ms",
+    "operator": ">",
+    "threshold_value": 3000,
+    "service": "db-service",
+    "severity": "critical",
+    "possible_causes": [
+      "connection_issue",
+      "lock_contention"
+    ]
+  }
+]

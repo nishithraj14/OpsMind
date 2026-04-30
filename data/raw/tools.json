@@ -1,0 +1,42 @@
+[
+  {
+    "tool": "query_logs",
+    "description": "Fetch logs",
+    "cost_score": 1,
+    "latency_ms": 100,
+    "priority": 1,
+    "use_when": [
+      "root cause analysis"
+    ]
+  },
+  {
+    "tool": "get_metrics",
+    "description": "Fetch metrics",
+    "cost_score": 2,
+    "latency_ms": 150,
+    "priority": 2,
+    "use_when": [
+      "performance debugging"
+    ]
+  },
+  {
+    "tool": "search_runbooks",
+    "description": "Find runbooks",
+    "cost_score": 1,
+    "latency_ms": 300,
+    "priority": 3,
+    "use_when": [
+      "resolution"
+    ]
+  },
+  {
+    "tool": "trace_request",
+    "description": "Trace requests",
+    "cost_score": 3,
+    "latency_ms": 800,
+    "priority": 4,
+    "use_when": [
+      "deep debugging"
+    ]
+  }
+]

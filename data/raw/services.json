@@ -1,0 +1,113 @@
+[
+  {
+    "service": "api-gateway",
+    "language": "Node.js",
+    "framework": "Express",
+    "dependencies": [
+      "auth-service",
+      "orders-service"
+    ],
+    "criticality": "high",
+    "type": "edge",
+    "common_issues": [
+      "rate_limit",
+      "upstream_failure"
+    ],
+    "observability": {
+      "logs": true,
+      "metrics": true,
+      "tracing": true
+    }
+  },
+  {
+    "service": "auth-service",
+    "language": "Java",
+    "framework": "Spring Boot",
+    "dependencies": [
+      "db-service"
+    ],
+    "criticality": "high",
+    "type": "stateless_backend",
+    "common_issues": [
+      "auth_failure",
+      "memory_issue"
+    ],
+    "observability": {
+      "logs": true,
+      "metrics": true,
+      "tracing": true
+    }
+  },
+  {
+    "service": "orders-service",
+    "language": "Python",
+    "framework": "Django",
+    "dependencies": [
+      "db-service"
+    ],
+    "criticality": "medium",
+    "type": "stateful_backend",
+    "common_issues": [
+      "db_issue",
+      "queue_delay"
+    ],
+    "observability": {
+      "logs": true,
+      "metrics": true,
+      "tracing": true
+    }
+  },
+  {
+    "service": "payments-service",
+    "language": "Java",
+    "framework": "Spring Boot",
+    "dependencies": [
+      "db-service"
+    ],
+    "criticality": "high",
+    "type": "stateful_backend",
+    "common_issues": [
+      "db_issue",
+      "memory_issue"
+    ],
+    "observability": {
+      "logs": true,
+      "metrics": true,
+      "tracing": true
+    }
+  },
+  {
+    "service": "db-service",
+    "language": "PostgreSQL",
+    "framework": "N/A",
+    "dependencies": [],
+    "criticality": "critical",
+    "type": "database",
+    "common_issues": [
+      "connection_issue",
+      "lock_contention"
+    ],
+    "observability": {
+      "logs": true,
+      "metrics": true,
+      "tracing": false
+    }
+  },
+  {
+    "service": "cache-service",
+    "language": "Redis",
+    "framework": "N/A",
+    "dependencies": [],
+    "criticality": "medium",
+    "type": "cache",
+    "common_issues": [
+      "eviction",
+      "memory_issue"
+    ],
+    "observability": {
+      "logs": true,
+      "metrics": true,
+      "tracing": false
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "api-gateway": [
+    "auth-service",
+    "orders-service"
+  ],
+  "orders-service": [
+    "payments-service",
+    "db-service"
+  ],
+  "payments-service": [
+    "db-service"
+  ],
+  "auth-service": [
+    "db-service"
+  ],
+  "cache-service": [],
+  "db-service": []
+}

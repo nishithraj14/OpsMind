@@ -1,0 +1,3956 @@
+[
+  {
+    "incident_id": "INC_001",
+    "origin_service": "api-gateway",
+    "service": "orders-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_ea614c73",
+      "LOG_bf538587",
+      "LOG_57f0b0ed",
+      "LOG_ecb41304",
+      "LOG_fe7dbbe1",
+      "LOG_ea54efb6",
+      "LOG_166e014a",
+      "LOG_d862087d",
+      "LOG_40ca6b97",
+      "LOG_a32840ae",
+      "LOG_02c2fe4a",
+      "LOG_9bed252e",
+      "LOG_6015b048",
+      "LOG_191d91e5",
+      "LOG_7a5703cc",
+      "LOG_25335988",
+      "LOG_03a9f6cd",
+      "LOG_fe6dc701",
+      "LOG_d72b331e",
+      "LOG_0a8a25a8",
+      "LOG_bd895a94",
+      "LOG_3323f477",
+      "LOG_a4885213",
+      "LOG_aaf3bdb0",
+      "LOG_e31d49f0",
+      "LOG_6abf3b0c",
+      "LOG_f89ab680",
+      "LOG_35db85b4",
+      "LOG_11bdcd68",
+      "LOG_2318085e",
+      "LOG_4984d1b4",
+      "LOG_e0b33def",
+      "LOG_d8b88cce",
+      "LOG_5decb2a8",
+      "LOG_15f1d517",
+      "LOG_63e9e61b",
+      "LOG_67e6962a",
+      "LOG_76952939",
+      "LOG_c0ee18ae",
+      "LOG_ac57d866",
+      "LOG_758931f6",
+      "LOG_b04e4883",
+      "LOG_c875e05e",
+      "LOG_ef23c275",
+      "LOG_573866e8"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 90,
+      "memory": 76,
+      "latency_ms": 533
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_002",
+    "origin_service": "cache-service",
+    "service": "api-gateway",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "api-gateway",
+      "cache-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_74298897",
+      "LOG_3d012894",
+      "LOG_78c46986",
+      "LOG_db783e6c",
+      "LOG_d2bf26af",
+      "LOG_732afd3f",
+      "LOG_bcdc035f",
+      "LOG_8def4626",
+      "LOG_7f3805b2",
+      "LOG_ef948e4f",
+      "LOG_0dd13e49",
+      "LOG_9efe9c81",
+      "LOG_a999f47a",
+      "LOG_4b6963f5",
+      "LOG_928b20cd",
+      "LOG_5d739a73",
+      "LOG_e7339d45",
+      "LOG_389b425d",
+      "LOG_e024ed5f",
+      "LOG_c5cf003d",
+      "LOG_7b760aaf",
+      "LOG_5a802958",
+      "LOG_916e0e4e",
+      "LOG_fc122fd2",
+      "LOG_7c2cb40e",
+      "LOG_6106c70d",
+      "LOG_cd4e58bf",
+      "LOG_654575c4",
+      "LOG_bfa5723a",
+      "LOG_fd4e4ba8",
+      "LOG_e1633ad6",
+      "LOG_18ee5960",
+      "LOG_23ef437a",
+      "LOG_f3ccdf7e",
+      "LOG_175f42e4",
+      "LOG_fe92200c",
+      "LOG_da2ba87a",
+      "LOG_a30ce74e"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 67,
+      "memory": 88,
+      "latency_ms": 2276
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_003",
+    "origin_service": "auth-service",
+    "service": "cache-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "payments-service",
+      "api-gateway",
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_8ea4cf54",
+      "LOG_848a23f0",
+      "LOG_e0304033",
+      "LOG_81a5bc4b",
+      "LOG_5d24daac",
+      "LOG_ed7de482",
+      "LOG_04237fee",
+      "LOG_a9239431",
+      "LOG_7fccc94b",
+      "LOG_a0aaab57",
+      "LOG_9f953833",
+      "LOG_b96e6665",
+      "LOG_bf851516",
+      "LOG_13486574",
+      "LOG_b8c9d8d7",
+      "LOG_0c1064b6",
+      "LOG_d4138943",
+      "LOG_88b51c64",
+      "LOG_532c456e",
+      "LOG_63f7e563",
+      "LOG_7aa0f908",
+      "LOG_e7bf22bc",
+      "LOG_ee5350ff",
+      "LOG_f9a27668"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 57,
+      "memory": 93,
+      "latency_ms": 3707
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_004",
+    "origin_service": "cache-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "cache-service",
+      "api-gateway"
+    ],
+    "log_ids": [
+      "LOG_02c6539f",
+      "LOG_f1193f8b",
+      "LOG_ba0f8e9b",
+      "LOG_5a682480",
+      "LOG_a8bfcaf3",
+      "LOG_b06428f5",
+      "LOG_18aaf46b",
+      "LOG_a5130643",
+      "LOG_095c4c01",
+      "LOG_b4c8f03a",
+      "LOG_6c471b57",
+      "LOG_16aaccd3",
+      "LOG_e1cdf500",
+      "LOG_04c3ad3a",
+      "LOG_8f69196d",
+      "LOG_25b8905d",
+      "LOG_3a4aef54",
+      "LOG_c8c13092",
+      "LOG_3746d1f1",
+      "LOG_37e3c640"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 83,
+      "memory": 50,
+      "latency_ms": 1081
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_005",
+    "origin_service": "orders-service",
+    "service": "cache-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "db-service",
+      "api-gateway",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_d8a0831b",
+      "LOG_03d175e4",
+      "LOG_dfa85dde",
+      "LOG_7134af11",
+      "LOG_88107ba6",
+      "LOG_6049d2c4",
+      "LOG_3dbb3e6e",
+      "LOG_eeed56da",
+      "LOG_dd877e07",
+      "LOG_839c8ac9",
+      "LOG_09588de5",
+      "LOG_8a48b150",
+      "LOG_e2e7d92c",
+      "LOG_165e617b",
+      "LOG_e02d8306",
+      "LOG_3256c69a",
+      "LOG_1ce77d20",
+      "LOG_289399ae",
+      "LOG_0a171d18",
+      "LOG_893c9bfa",
+      "LOG_97e19a2e",
+      "LOG_fc019162",
+      "LOG_ed6b7e24",
+      "LOG_307aff7b",
+      "LOG_59608b42",
+      "LOG_ef489655",
+      "LOG_c93b9426",
+      "LOG_02352650",
+      "LOG_f3d7c489",
+      "LOG_9fa5a39c",
+      "LOG_b7b028ef",
+      "LOG_aa7c88d6",
+      "LOG_6d43296e",
+      "LOG_8f2f1363",
+      "LOG_b2d9d12e",
+      "LOG_48d0d492",
+      "LOG_c19e825a",
+      "LOG_20d33bd2",
+      "LOG_82ec40a4",
+      "LOG_2196baab",
+      "LOG_d58acd90",
+      "LOG_7bfffbc3",
+      "LOG_0b3c5ea7",
+      "LOG_52c9eebe",
+      "LOG_01f487c6",
+      "LOG_5ec528b8"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 92,
+      "memory": 83,
+      "latency_ms": 3326
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_006",
+    "origin_service": "payments-service",
+    "service": "api-gateway",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "api-gateway"
+    ],
+    "log_ids": [
+      "LOG_42f76fd9",
+      "LOG_ca8f8519",
+      "LOG_9367d54a",
+      "LOG_79280909",
+      "LOG_c0b79375",
+      "LOG_45ead6b6",
+      "LOG_8fd64406",
+      "LOG_721b8777",
+      "LOG_f4239cc1",
+      "LOG_d6253266",
+      "LOG_3501afeb",
+      "LOG_8da72d12",
+      "LOG_527f582a",
+      "LOG_1989fef1",
+      "LOG_6eacb117",
+      "LOG_75af1319",
+      "LOG_c1bc10aa",
+      "LOG_da90b189",
+      "LOG_d187dc4f",
+      "LOG_5ea10dfe",
+      "LOG_a08a71e0"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 72,
+      "memory": 78,
+      "latency_ms": 3788
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_007",
+    "origin_service": "api-gateway",
+    "service": "auth-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_a7608ce3",
+      "LOG_42172783",
+      "LOG_0b6f6959",
+      "LOG_9f9fa143",
+      "LOG_de42718c",
+      "LOG_be75a4e4",
+      "LOG_0d01c1ac",
+      "LOG_9a0907e1",
+      "LOG_d171b357",
+      "LOG_b164770a",
+      "LOG_7ea64384",
+      "LOG_f13f2d40",
+      "LOG_830dfd9c",
+      "LOG_ac0bc1e9",
+      "LOG_8f659ced",
+      "LOG_5d6eb15a",
+      "LOG_da9ff195",
+      "LOG_c7412847",
+      "LOG_b4e1fa7e",
+      "LOG_cae237b9",
+      "LOG_be813883",
+      "LOG_29344bfc",
+      "LOG_fbf54d07",
+      "LOG_f17f0fff"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 61,
+      "memory": 82,
+      "latency_ms": 4433
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_008",
+    "origin_service": "payments-service",
+    "service": "payments-service",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_3067942c",
+      "LOG_2ee0bd8e",
+      "LOG_b7bb3315",
+      "LOG_88a3c78c",
+      "LOG_a3fe394f",
+      "LOG_79896d20",
+      "LOG_d0fd5a71",
+      "LOG_c042f194",
+      "LOG_e6dbaed1",
+      "LOG_03777dc5",
+      "LOG_3446cb31",
+      "LOG_d8c35e95",
+      "LOG_1cfa0125",
+      "LOG_baf6f80e",
+      "LOG_f0d0e87d",
+      "LOG_ae323832",
+      "LOG_e03ccbc1",
+      "LOG_6b200009",
+      "LOG_d50e3c80",
+      "LOG_5d8da016",
+      "LOG_442dcc96"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 81,
+      "memory": 73,
+      "latency_ms": 2216
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_009",
+    "origin_service": "api-gateway",
+    "service": "db-service",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "auth-service",
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_d496d90f",
+      "LOG_65ef2493",
+      "LOG_9ac62278",
+      "LOG_fd24cf66",
+      "LOG_6182789a",
+      "LOG_e64fbc74",
+      "LOG_8c404ee7",
+      "LOG_22da8434",
+      "LOG_3b5793b5",
+      "LOG_8edadc9e",
+      "LOG_8e149669",
+      "LOG_6649b66c",
+      "LOG_597b91f8",
+      "LOG_28a347ad",
+      "LOG_4fff9c60",
+      "LOG_97583805",
+      "LOG_327a0bc6",
+      "LOG_ae74bafa",
+      "LOG_aec4bce7",
+      "LOG_7aec13fb",
+      "LOG_de0dbf50",
+      "LOG_a22bafd6",
+      "LOG_767b20f9",
+      "LOG_9d616808",
+      "LOG_b8ac5663",
+      "LOG_5969e0cf",
+      "LOG_18497c38",
+      "LOG_1e98658b",
+      "LOG_8ab658da",
+      "LOG_05dc4291",
+      "LOG_f113631b",
+      "LOG_5497f0b7",
+      "LOG_b746d528",
+      "LOG_594098b9",
+      "LOG_ef434cae",
+      "LOG_e5174ddb",
+      "LOG_15226a19",
+      "LOG_755a8939",
+      "LOG_e028e31f",
+      "LOG_9a00e2e1",
+      "LOG_79207b62"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 72,
+      "memory": 54,
+      "latency_ms": 4601
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_010",
+    "origin_service": "cache-service",
+    "service": "auth-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service",
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_5969b2c2",
+      "LOG_7d2a06f2",
+      "LOG_38e16d2f",
+      "LOG_bd683c47",
+      "LOG_f42fdf6d",
+      "LOG_f77f75d0",
+      "LOG_eecb651c",
+      "LOG_714053a8",
+      "LOG_934726d5",
+      "LOG_6af9b4cc",
+      "LOG_03a4d0bb",
+      "LOG_fbe2cf02",
+      "LOG_b0208baf",
+      "LOG_7144b6c3",
+      "LOG_8d15218b",
+      "LOG_47e591e1",
+      "LOG_83e55617",
+      "LOG_a7e9c834",
+      "LOG_0b1fb6fc",
+      "LOG_ad1ab3f2",
+      "LOG_a050fcbb",
+      "LOG_770274cb",
+      "LOG_86c90ab1",
+      "LOG_4b88a819",
+      "LOG_37680496",
+      "LOG_dc7583cf",
+      "LOG_b193e0b9",
+      "LOG_677b4ad6",
+      "LOG_3c45a622",
+      "LOG_80b8bc3a",
+      "LOG_807ef35d",
+      "LOG_cbfd9f29",
+      "LOG_fb87c8bf",
+      "LOG_f67f79f8",
+      "LOG_3fb86a03",
+      "LOG_fafaf80e",
+      "LOG_92d17363",
+      "LOG_54ec86e9",
+      "LOG_ca0ada87",
+      "LOG_d03339bb"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 74,
+      "memory": 63,
+      "latency_ms": 4450
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_011",
+    "origin_service": "auth-service",
+    "service": "db-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_077a56ac",
+      "LOG_2b5eda8a",
+      "LOG_1a35ebed",
+      "LOG_a5ec979e",
+      "LOG_a829a285",
+      "LOG_5a6c4571",
+      "LOG_a5bdfd1c",
+      "LOG_7757d57f",
+      "LOG_491d84f7",
+      "LOG_51b5d80d",
+      "LOG_71ccb99b",
+      "LOG_d5788857",
+      "LOG_2806e1bf",
+      "LOG_d736482c",
+      "LOG_d150782b",
+      "LOG_bbbaefff",
+      "LOG_13910ece",
+      "LOG_dbda2485",
+      "LOG_ec4d1513",
+      "LOG_72733bd7",
+      "LOG_d507b1b0",
+      "LOG_41033b6c",
+      "LOG_4b110e6d",
+      "LOG_270e077f",
+      "LOG_bd60d2b1",
+      "LOG_4b7aa9e6"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 73,
+      "memory": 92,
+      "latency_ms": 1584
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_012",
+    "origin_service": "db-service",
+    "service": "payments-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_e89011f3",
+      "LOG_bf349c46",
+      "LOG_5483ea2e",
+      "LOG_35a98f00",
+      "LOG_affee8a9",
+      "LOG_03727f7b",
+      "LOG_42644ae6",
+      "LOG_a3c73f12",
+      "LOG_3eda64b9",
+      "LOG_f4fec8a2",
+      "LOG_55d23aeb",
+      "LOG_77e01485",
+      "LOG_a5e0cf12",
+      "LOG_62302d2e",
+      "LOG_aa8e8da1",
+      "LOG_106708d1",
+      "LOG_8a4d5a25",
+      "LOG_793789ff",
+      "LOG_88b7bf5f",
+      "LOG_512c4209",
+      "LOG_1ae06a9a",
+      "LOG_87b529c4",
+      "LOG_a555420a",
+      "LOG_34b6ae68",
+      "LOG_f4157454",
+      "LOG_cc35b613",
+      "LOG_cd53ccea",
+      "LOG_01439fec",
+      "LOG_1f822a41",
+      "LOG_4f2d193d",
+      "LOG_d35f84ea",
+      "LOG_b2a7c2a1",
+      "LOG_42e6ffbe",
+      "LOG_59880b2a",
+      "LOG_b5c31022",
+      "LOG_1f465bd9",
+      "LOG_f0506ad3",
+      "LOG_b5c2a90e",
+      "LOG_3b044f0a",
+      "LOG_4b00ccae"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 73,
+      "memory": 53,
+      "latency_ms": 2902
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_013",
+    "origin_service": "payments-service",
+    "service": "api-gateway",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "orders-service"
+    ],
+    "log_ids": [
+      "LOG_6b130dd1",
+      "LOG_5c9f4d19",
+      "LOG_dc00dad7",
+      "LOG_a209a771",
+      "LOG_39cbfc1d",
+      "LOG_880e5464",
+      "LOG_9ddb3114",
+      "LOG_734e42ba",
+      "LOG_83ad488c",
+      "LOG_cb4bdb6e",
+      "LOG_b7f7769b",
+      "LOG_870fdd72",
+      "LOG_7d9930ef",
+      "LOG_b0d412a5",
+      "LOG_ff693e5e",
+      "LOG_c07852ca",
+      "LOG_96040512",
+      "LOG_d2981243",
+      "LOG_fde163f5",
+      "LOG_b0926f8a",
+      "LOG_364bf150",
+      "LOG_7c6cd545",
+      "LOG_acb6e9f5",
+      "LOG_d33bd533",
+      "LOG_3444c7ba",
+      "LOG_c0f8e252",
+      "LOG_b1d2d7e2",
+      "LOG_d939d479",
+      "LOG_bd69a37a",
+      "LOG_f5d1b066",
+      "LOG_f7cfab22",
+      "LOG_75be66e8",
+      "LOG_c026176e",
+      "LOG_b2d05cf8",
+      "LOG_9b09f2fe",
+      "LOG_532e0e22"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 69,
+      "memory": 50,
+      "latency_ms": 1396
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_014",
+    "origin_service": "payments-service",
+    "service": "cache-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_94153c3e",
+      "LOG_a978f5fc",
+      "LOG_13d3c850",
+      "LOG_076cff11",
+      "LOG_1146b156",
+      "LOG_55f9d462",
+      "LOG_9a06f3b9",
+      "LOG_bf68d5d0",
+      "LOG_b5fb786b",
+      "LOG_11eeec31",
+      "LOG_60851293",
+      "LOG_f7957ded",
+      "LOG_5e629b5e",
+      "LOG_e746a2e4",
+      "LOG_33e602ec",
+      "LOG_3bc9d13b",
+      "LOG_8744a0c5",
+      "LOG_c46dd192",
+      "LOG_31320495",
+      "LOG_4d95050b",
+      "LOG_e9d53eae",
+      "LOG_8ec488cc",
+      "LOG_1e1f59de",
+      "LOG_b209a888",
+      "LOG_52c64455",
+      "LOG_b4bf64f1",
+      "LOG_910bef12"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 69,
+      "memory": 85,
+      "latency_ms": 3874
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_015",
+    "origin_service": "auth-service",
+    "service": "cache-service",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "cache-service",
+      "payments-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_859c2bb5",
+      "LOG_4d9a02fe",
+      "LOG_567812f7",
+      "LOG_b1b08693",
+      "LOG_a7193020",
+      "LOG_df6ea2eb",
+      "LOG_9ddc64d3",
+      "LOG_a40e6e39",
+      "LOG_e6510725",
+      "LOG_9ed93f22",
+      "LOG_d352d846",
+      "LOG_e401981d",
+      "LOG_56b5f11a",
+      "LOG_309f1f76",
+      "LOG_9d2b68d9",
+      "LOG_3621dad8",
+      "LOG_0d4669dc",
+      "LOG_8aef6512",
+      "LOG_3b2f3437",
+      "LOG_5365296d"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 94,
+      "memory": 67,
+      "latency_ms": 874
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_016",
+    "origin_service": "api-gateway",
+    "service": "payments-service",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_5a611611",
+      "LOG_11a39db3",
+      "LOG_3816c945",
+      "LOG_18ff0b05",
+      "LOG_0c13933f",
+      "LOG_e4a49d64",
+      "LOG_72fb3bea",
+      "LOG_08a01887",
+      "LOG_7af2564e",
+      "LOG_e94b7da9",
+      "LOG_c391fbd5",
+      "LOG_84a5d9a1",
+      "LOG_518e3a66",
+      "LOG_408e9617",
+      "LOG_31787fa5",
+      "LOG_6d16bbc8",
+      "LOG_860d8144",
+      "LOG_3740c152",
+      "LOG_72514b5f",
+      "LOG_1539400f",
+      "LOG_e1a05923",
+      "LOG_28557099",
+      "LOG_8d5ff6e9",
+      "LOG_813b3df8"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 84,
+      "memory": 94,
+      "latency_ms": 2270
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_017",
+    "origin_service": "auth-service",
+    "service": "api-gateway",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_cb0ff167",
+      "LOG_0c132c40",
+      "LOG_04b765b0",
+      "LOG_eb5af4ac",
+      "LOG_c72872d0",
+      "LOG_fdf0b4bf",
+      "LOG_8ef76f92",
+      "LOG_a0e124e2",
+      "LOG_47a430d0",
+      "LOG_4b0840a3",
+      "LOG_8e0b2730",
+      "LOG_60d84622",
+      "LOG_6f2c8f16",
+      "LOG_b37c02e6",
+      "LOG_d0a5e9dd",
+      "LOG_de766f56",
+      "LOG_e864212c",
+      "LOG_f8e4a555",
+      "LOG_bb0d572e",
+      "LOG_9dd28d06",
+      "LOG_70412403",
+      "LOG_d30ce620",
+      "LOG_d73f5c2f",
+      "LOG_99ddef7d",
+      "LOG_c80c1151",
+      "LOG_0c22d962",
+      "LOG_d836f6b2",
+      "LOG_4f990dbf",
+      "LOG_0c4d91bb",
+      "LOG_8d7ffcfd",
+      "LOG_e85be80b",
+      "LOG_4db829f9",
+      "LOG_31838ec0",
+      "LOG_bd7fa93c",
+      "LOG_e386359c",
+      "LOG_e2ab3d92",
+      "LOG_e7b30a16",
+      "LOG_51d84f98"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 93,
+      "memory": 57,
+      "latency_ms": 3897
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_018",
+    "origin_service": "payments-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_92dbbe72",
+      "LOG_9a920370",
+      "LOG_54b58e43",
+      "LOG_36ecf374",
+      "LOG_2dec2ee6",
+      "LOG_66030d9a",
+      "LOG_8424a737",
+      "LOG_313d4e53",
+      "LOG_5cefc4b9",
+      "LOG_41608285",
+      "LOG_6d5a941c",
+      "LOG_04a78ecc",
+      "LOG_9fc94fa7",
+      "LOG_2567109e",
+      "LOG_cd7150e5",
+      "LOG_c5ab048b",
+      "LOG_7f1fe010",
+      "LOG_db6b243f",
+      "LOG_3a7c5931",
+      "LOG_d3e2e4ba",
+      "LOG_b122e30f",
+      "LOG_380b6fec",
+      "LOG_8f41553a",
+      "LOG_433a1d73",
+      "LOG_fc14c188",
+      "LOG_0d90fb94",
+      "LOG_6572c3b7",
+      "LOG_f554e71d",
+      "LOG_1bf75054",
+      "LOG_5d9261c0",
+      "LOG_8c2f24b8",
+      "LOG_5f185b25",
+      "LOG_81d697d7",
+      "LOG_47156296",
+      "LOG_0f2a7bbd",
+      "LOG_664e4a05",
+      "LOG_9f0bd5e6",
+      "LOG_c7a6e347",
+      "LOG_1c015933",
+      "LOG_0ab75ed9",
+      "LOG_ff52c55e",
+      "LOG_ea656bd7",
+      "LOG_613f3aac",
+      "LOG_26bb83db",
+      "LOG_180daec5",
+      "LOG_4b465f09",
+      "LOG_d4ea9e83"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 73,
+      "memory": 81,
+      "latency_ms": 1201
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_019",
+    "origin_service": "payments-service",
+    "service": "payments-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "auth-service",
+      "orders-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_6337a792",
+      "LOG_66fa061c",
+      "LOG_17940236",
+      "LOG_f0d80db0",
+      "LOG_a0263986",
+      "LOG_24e84b4e",
+      "LOG_c0d32517",
+      "LOG_b5044373",
+      "LOG_2d321e3e",
+      "LOG_37717062",
+      "LOG_3bcd7ae7",
+      "LOG_77c5632f",
+      "LOG_a8cadcca",
+      "LOG_ab06829e",
+      "LOG_74a733ff",
+      "LOG_a543d7dd",
+      "LOG_cd89d6b8",
+      "LOG_5bde2858",
+      "LOG_348d06bd",
+      "LOG_a980ed8e"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 63,
+      "memory": 51,
+      "latency_ms": 1291
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_020",
+    "origin_service": "auth-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_4af97682",
+      "LOG_87578af1",
+      "LOG_e118081a",
+      "LOG_b81c09d9",
+      "LOG_5e0013bf",
+      "LOG_0cb39f97",
+      "LOG_7779bac5",
+      "LOG_c38ef395",
+      "LOG_72c6c950",
+      "LOG_92e4c2cf",
+      "LOG_6cd72eea",
+      "LOG_360d2573",
+      "LOG_b0e463da",
+      "LOG_34ec3279",
+      "LOG_fad40b9a",
+      "LOG_929fa812",
+      "LOG_64ef2796",
+      "LOG_6d57c79e",
+      "LOG_ef5e8b70",
+      "LOG_d2b1af11",
+      "LOG_cf2eee9e",
+      "LOG_3ce6ab29",
+      "LOG_a28091a7",
+      "LOG_44d85753",
+      "LOG_04e21c0d",
+      "LOG_9a756387",
+      "LOG_ae777104",
+      "LOG_41a86a9e",
+      "LOG_68a95873",
+      "LOG_eaab9443",
+      "LOG_80a3f686",
+      "LOG_f909205c",
+      "LOG_01ca98ec",
+      "LOG_06c8bb1f"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 72,
+      "memory": 93,
+      "latency_ms": 1163
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_021",
+    "origin_service": "payments-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "orders-service",
+      "payments-service",
+      "api-gateway"
+    ],
+    "log_ids": [
+      "LOG_ebce3864",
+      "LOG_375207e0",
+      "LOG_8f75a7cc",
+      "LOG_d89b31b2",
+      "LOG_782bf85e",
+      "LOG_409d4452",
+      "LOG_9423a470",
+      "LOG_59cc8d59",
+      "LOG_1d1c6b51",
+      "LOG_28aef6b5",
+      "LOG_51157438",
+      "LOG_3a6347a2",
+      "LOG_d2924b06",
+      "LOG_0574819b",
+      "LOG_0451cdba",
+      "LOG_660fa80f",
+      "LOG_87793874",
+      "LOG_4b735bbb",
+      "LOG_bbd8cf9d",
+      "LOG_b505f87a",
+      "LOG_92c4cd0c",
+      "LOG_68e9afdd",
+      "LOG_5e1d5267",
+      "LOG_ad3e77e7",
+      "LOG_d1cd8fed",
+      "LOG_7d2867ed",
+      "LOG_67c844af",
+      "LOG_6e33980c",
+      "LOG_e4fcc451",
+      "LOG_8fb79cef",
+      "LOG_8e92aa5c",
+      "LOG_92885826",
+      "LOG_293f52fb",
+      "LOG_983d2514",
+      "LOG_b9b393b1",
+      "LOG_eb7afdec",
+      "LOG_b5232332",
+      "LOG_2a9fa7d5",
+      "LOG_bd1e5ade"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 70,
+      "memory": 50,
+      "latency_ms": 1877
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_022",
+    "origin_service": "cache-service",
+    "service": "payments-service",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "cache-service",
+      "auth-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_16c4d475",
+      "LOG_8c20db79",
+      "LOG_edad064a",
+      "LOG_082f455f",
+      "LOG_7177e856",
+      "LOG_df17950d",
+      "LOG_7792dcf8",
+      "LOG_a865725a",
+      "LOG_7bd1d9cf",
+      "LOG_cb058d15",
+      "LOG_4acc7554",
+      "LOG_f9ce1cf4",
+      "LOG_1eb48256",
+      "LOG_0f1d9392",
+      "LOG_670260cb",
+      "LOG_687bd5bb",
+      "LOG_f9fa54fa",
+      "LOG_a4f58d1f",
+      "LOG_61cf37c5",
+      "LOG_217a9b04",
+      "LOG_5a4bdca6",
+      "LOG_0e11408b",
+      "LOG_4382263f",
+      "LOG_49be0136",
+      "LOG_d877f036",
+      "LOG_76fc7b67",
+      "LOG_8c779cc9",
+      "LOG_4e31baab",
+      "LOG_5bc3b227",
+      "LOG_e70a6fec",
+      "LOG_449761bd",
+      "LOG_4fcba648",
+      "LOG_bd1b0e9c",
+      "LOG_6cdcb0fb",
+      "LOG_eebf8616",
+      "LOG_f1ea9ca4",
+      "LOG_83abcdaf",
+      "LOG_86292c3b",
+      "LOG_18c9c338",
+      "LOG_d45d645f",
+      "LOG_35d1a20d",
+      "LOG_6af5e67c",
+      "LOG_3f3f990c",
+      "LOG_035a3e97",
+      "LOG_680f8c3e"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 81,
+      "memory": 85,
+      "latency_ms": 3269
+    },
+    "possible_causes": [
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_023",
+    "origin_service": "auth-service",
+    "service": "cache-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "auth-service",
+      "cache-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_7dc6d2b1",
+      "LOG_1e28c094",
+      "LOG_6fcf7468",
+      "LOG_ef64d4f1",
+      "LOG_13d91587",
+      "LOG_7350ad77",
+      "LOG_30c5c5f7",
+      "LOG_a0b41dc7",
+      "LOG_a2306ce2",
+      "LOG_ae7b8870",
+      "LOG_e7af3feb",
+      "LOG_be055c4f",
+      "LOG_6d978ffb",
+      "LOG_6be8af15",
+      "LOG_a1a064e2",
+      "LOG_bdb5d46f",
+      "LOG_73495734",
+      "LOG_d2c87bd4",
+      "LOG_ebf185a1",
+      "LOG_e6063cb2",
+      "LOG_22d90d15",
+      "LOG_1c4be981",
+      "LOG_15270725",
+      "LOG_7af7bc47",
+      "LOG_75040aca",
+      "LOG_cd37a119",
+      "LOG_05312ec0",
+      "LOG_675ef6de",
+      "LOG_4c2e9791",
+      "LOG_e340ea3d",
+      "LOG_8a664c77",
+      "LOG_639eead1",
+      "LOG_b26cc477",
+      "LOG_6d761302",
+      "LOG_201dd385",
+      "LOG_eeeca6db",
+      "LOG_620a9826",
+      "LOG_639aefc5",
+      "LOG_9e70a233",
+      "LOG_1c49f1a7",
+      "LOG_fad37e0a",
+      "LOG_e2c80f41",
+      "LOG_3f7da14e",
+      "LOG_e3b42f3b",
+      "LOG_98c7092c",
+      "LOG_53214d30",
+      "LOG_ed926995"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 58,
+      "memory": 78,
+      "latency_ms": 2167
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "unknown",
+      "runbook_id": null
+    }
+  },
+  {
+    "incident_id": "INC_024",
+    "origin_service": "db-service",
+    "service": "orders-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "orders-service",
+      "auth-service",
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_14b1b872",
+      "LOG_97f8b4b1",
+      "LOG_bacd34ee",
+      "LOG_f95f5b2b",
+      "LOG_ce853fad",
+      "LOG_a9e93393",
+      "LOG_08325408",
+      "LOG_f1d81a46",
+      "LOG_cd9df01b",
+      "LOG_7b2ae9d7",
+      "LOG_9c064d2b",
+      "LOG_72340a2e",
+      "LOG_56d5fe8a",
+      "LOG_201828f6",
+      "LOG_3a2cc5db",
+      "LOG_8cc97ac1",
+      "LOG_e0bb3c5d",
+      "LOG_8276764c",
+      "LOG_7d041359",
+      "LOG_3b7ec9e0",
+      "LOG_85a15d7d",
+      "LOG_74b31565",
+      "LOG_8c95679f",
+      "LOG_5284148c",
+      "LOG_1711131d",
+      "LOG_20f44cc5",
+      "LOG_3e5890a6",
+      "LOG_6725cb0c",
+      "LOG_786e2015",
+      "LOG_70723c7b",
+      "LOG_98fa17a0",
+      "LOG_95714f15"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 90,
+      "memory": 85,
+      "latency_ms": 682
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_025",
+    "origin_service": "orders-service",
+    "service": "orders-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service",
+      "orders-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_9f952441",
+      "LOG_dab0ce0b",
+      "LOG_f79d00f2",
+      "LOG_26be6144",
+      "LOG_f6efae8c",
+      "LOG_762d263e",
+      "LOG_7df60fc2",
+      "LOG_0259a2cb",
+      "LOG_d3b6ba0c",
+      "LOG_6c6626ee",
+      "LOG_d042345a",
+      "LOG_c50ee22c",
+      "LOG_38374ac0",
+      "LOG_5c20c337",
+      "LOG_d9df8754",
+      "LOG_8868e68a",
+      "LOG_9856d0dc",
+      "LOG_4cfb8c7c",
+      "LOG_ca8029e0",
+      "LOG_25079903",
+      "LOG_a08d2d19",
+      "LOG_8caede65",
+      "LOG_2b0ce43c",
+      "LOG_7c4a49cf",
+      "LOG_77d13abd",
+      "LOG_5fdbe6c7",
+      "LOG_84749aee",
+      "LOG_a773b64d",
+      "LOG_6a726dbb",
+      "LOG_a02a5791",
+      "LOG_6e415605",
+      "LOG_7b16af2a",
+      "LOG_077e9afb",
+      "LOG_96393429",
+      "LOG_47fcc356",
+      "LOG_1dcc9023",
+      "LOG_c7766f57",
+      "LOG_e75bbf4f",
+      "LOG_9ad7103e",
+      "LOG_7a0c5ff8",
+      "LOG_744a5c2d",
+      "LOG_6af72391",
+      "LOG_a72a6fea",
+      "LOG_f3308d2f",
+      "LOG_b4cc99f5",
+      "LOG_e54aee10",
+      "LOG_9f013fd6"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 85,
+      "memory": 94,
+      "latency_ms": 3609
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_026",
+    "origin_service": "cache-service",
+    "service": "cache-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "cache-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_a777c779",
+      "LOG_1774875d",
+      "LOG_fbf254df",
+      "LOG_d12a539f",
+      "LOG_910e2835",
+      "LOG_e75fac5e",
+      "LOG_3450b989",
+      "LOG_791053f1",
+      "LOG_dfa5eeeb",
+      "LOG_8b03274a",
+      "LOG_70a9d5cc",
+      "LOG_b3a25491",
+      "LOG_104de7ae",
+      "LOG_37393b3b",
+      "LOG_fb958610",
+      "LOG_94b4b207",
+      "LOG_3f5617db",
+      "LOG_a4b47948",
+      "LOG_adf214dd",
+      "LOG_3e9ebb94",
+      "LOG_f4a5cbf0",
+      "LOG_9a5cdc9e",
+      "LOG_e751e66b",
+      "LOG_e0432ca3",
+      "LOG_5551c326",
+      "LOG_a5acdeb0",
+      "LOG_321576f6",
+      "LOG_aa2a6025",
+      "LOG_1ccb28c0",
+      "LOG_e28ee2aa",
+      "LOG_c8f750de",
+      "LOG_2767a48d",
+      "LOG_caf8e64c",
+      "LOG_db63b7c9",
+      "LOG_44eee12a",
+      "LOG_e0e8074f",
+      "LOG_736b8272",
+      "LOG_bc603d51",
+      "LOG_bb07481a",
+      "LOG_aac73680",
+      "LOG_86673e50",
+      "LOG_088be2eb",
+      "LOG_79630158",
+      "LOG_71de6397",
+      "LOG_76cca3a9",
+      "LOG_d24ea8a9",
+      "LOG_efe12d75",
+      "LOG_b28b21d8",
+      "LOG_2532b2ef"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 71,
+      "memory": 56,
+      "latency_ms": 3000
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_027",
+    "origin_service": "cache-service",
+    "service": "orders-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "orders-service"
+    ],
+    "log_ids": [
+      "LOG_56f3bcde",
+      "LOG_273cf1f7",
+      "LOG_1c4df350",
+      "LOG_79ed8808",
+      "LOG_0e2a1c8f",
+      "LOG_e3c81047",
+      "LOG_9197357c",
+      "LOG_44daa544",
+      "LOG_3e56eee3",
+      "LOG_7d9ba04a",
+      "LOG_83fa2627",
+      "LOG_184d08af",
+      "LOG_d5aac2e2",
+      "LOG_2f23f7b1",
+      "LOG_690af6f0",
+      "LOG_5fffb5a2",
+      "LOG_0f5b59f1",
+      "LOG_8dbb2565",
+      "LOG_1054d0fe",
+      "LOG_1fb16245",
+      "LOG_b6e11742",
+      "LOG_0e7ee8dc",
+      "LOG_77878beb",
+      "LOG_48c7e670",
+      "LOG_67604f77",
+      "LOG_831e4eaa",
+      "LOG_98866439",
+      "LOG_7a420025",
+      "LOG_bfa4a299",
+      "LOG_0bd9e0bc",
+      "LOG_c51270fa",
+      "LOG_ed079075",
+      "LOG_68a27a5e",
+      "LOG_41493006",
+      "LOG_fa3b1b74"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 74,
+      "memory": 50,
+      "latency_ms": 4344
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_028",
+    "origin_service": "api-gateway",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_e9409bf8",
+      "LOG_87ec675a",
+      "LOG_ebd3eb74",
+      "LOG_964ac089",
+      "LOG_53d0834c",
+      "LOG_40a7ccd1",
+      "LOG_db53ff0b",
+      "LOG_d4515d93",
+      "LOG_915593e5",
+      "LOG_97ef6d35",
+      "LOG_1c70fb5d",
+      "LOG_0e89b23b",
+      "LOG_02a7d812",
+      "LOG_7e20767d",
+      "LOG_cfaf754c",
+      "LOG_14d3a1d6",
+      "LOG_49b9de66",
+      "LOG_504131e8",
+      "LOG_36ff3e1a",
+      "LOG_4fcb204a",
+      "LOG_b4ce20d3",
+      "LOG_5f315702",
+      "LOG_d0275948",
+      "LOG_c6e48818",
+      "LOG_a956f439",
+      "LOG_14d1dcdd",
+      "LOG_a074eabd",
+      "LOG_5ec13f1f",
+      "LOG_c085d6d7",
+      "LOG_23c10f23",
+      "LOG_df0df0b1",
+      "LOG_3ce62002",
+      "LOG_45acac98",
+      "LOG_73dc1cc5",
+      "LOG_f1685556",
+      "LOG_73523077",
+      "LOG_dab725fa",
+      "LOG_42fa5f83",
+      "LOG_4576fe42"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 71,
+      "memory": 52,
+      "latency_ms": 3375
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_029",
+    "origin_service": "payments-service",
+    "service": "api-gateway",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "api-gateway",
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_93bdf3f4",
+      "LOG_213c28f4",
+      "LOG_fb195aed",
+      "LOG_b47c9813",
+      "LOG_7a7357b9",
+      "LOG_f05ae0d3",
+      "LOG_46407a6f",
+      "LOG_c505cba9",
+      "LOG_e14714f5",
+      "LOG_a347b012",
+      "LOG_6753e1b9",
+      "LOG_087f7fea",
+      "LOG_dfc1a234",
+      "LOG_0093ea85",
+      "LOG_81d89a52",
+      "LOG_572f1a07",
+      "LOG_28601734",
+      "LOG_5649cb4c",
+      "LOG_2967568d",
+      "LOG_8f5492d5",
+      "LOG_5d485e7d",
+      "LOG_f233ab7d",
+      "LOG_56d94da2",
+      "LOG_fd7bf2b0",
+      "LOG_10149b66",
+      "LOG_064bcabd",
+      "LOG_36c22f12",
+      "LOG_0b90dca2",
+      "LOG_6e549b6a",
+      "LOG_57fddae6",
+      "LOG_9a5c5d57",
+      "LOG_8530a750",
+      "LOG_bfee1e88",
+      "LOG_64af1127",
+      "LOG_ad90cb84",
+      "LOG_1360ab7f",
+      "LOG_d2b4a13f",
+      "LOG_75ba104e",
+      "LOG_448158f0",
+      "LOG_e4a9641c"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 66,
+      "memory": 57,
+      "latency_ms": 2687
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_030",
+    "origin_service": "db-service",
+    "service": "payments-service",
+    "severity": "critical",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "api-gateway"
+    ],
+    "log_ids": [
+      "LOG_3b87511b",
+      "LOG_5c8b3535",
+      "LOG_2ec6b1ca",
+      "LOG_593181e7",
+      "LOG_2fa84854",
+      "LOG_d5e059ab",
+      "LOG_dc4e9964",
+      "LOG_bce3ad01",
+      "LOG_a6e4c98b",
+      "LOG_8796f407",
+      "LOG_6bff6118",
+      "LOG_8e3a162b",
+      "LOG_9c38b723",
+      "LOG_5a8857fa",
+      "LOG_e94f6604",
+      "LOG_80201003",
+      "LOG_3bb45cea",
+      "LOG_3c133ca7",
+      "LOG_e227ba36",
+      "LOG_cffd442a",
+      "LOG_886f78c6",
+      "LOG_cb60330b",
+      "LOG_aac0351e",
+      "LOG_0f05a587",
+      "LOG_a492bb45",
+      "LOG_d6704ca8",
+      "LOG_57a5d30e",
+      "LOG_123ee6d2",
+      "LOG_ab3f20fd",
+      "LOG_bc1f8171",
+      "LOG_9c623225",
+      "LOG_a545e211",
+      "LOG_4d30c234",
+      "LOG_986bebaa",
+      "LOG_ba37bfc9",
+      "LOG_b21fa117",
+      "LOG_8973c59c"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 51,
+      "memory": 67,
+      "latency_ms": 3301
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_031",
+    "origin_service": "auth-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "orders-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_b937e6d1",
+      "LOG_788943f4",
+      "LOG_8eff8ff6",
+      "LOG_7438ac01",
+      "LOG_631657d4",
+      "LOG_df855746",
+      "LOG_b207f40a",
+      "LOG_7c5af780",
+      "LOG_810e9dbc",
+      "LOG_4af03d8b",
+      "LOG_04419c60",
+      "LOG_fa381fcc",
+      "LOG_87b6a399",
+      "LOG_c7162e87",
+      "LOG_50def06a",
+      "LOG_001f45a9",
+      "LOG_d3adff14",
+      "LOG_594fc946",
+      "LOG_b86e2b61",
+      "LOG_aa4cb04e",
+      "LOG_b8f0deb0",
+      "LOG_c4a0f609",
+      "LOG_c816e27d",
+      "LOG_330b52c0",
+      "LOG_87d913e4",
+      "LOG_71c709d9",
+      "LOG_552e8167",
+      "LOG_afc1b538",
+      "LOG_812131c6",
+      "LOG_8661675a",
+      "LOG_9f15f308",
+      "LOG_efa6a9e0",
+      "LOG_ce196723",
+      "LOG_a1878b53",
+      "LOG_ff66a5f6",
+      "LOG_488c991b",
+      "LOG_a8778617",
+      "LOG_5e4348ea",
+      "LOG_4d143ede",
+      "LOG_02c8ec59",
+      "LOG_9251736b",
+      "LOG_f452f1f7",
+      "LOG_e734ee17",
+      "LOG_a0163029",
+      "LOG_093862d7",
+      "LOG_c05ff3f8",
+      "LOG_21c94a44"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 68,
+      "memory": 72,
+      "latency_ms": 4657
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_032",
+    "origin_service": "api-gateway",
+    "service": "payments-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "cache-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_267c7d95",
+      "LOG_a04edba2",
+      "LOG_7b70d6c7",
+      "LOG_11bab62c",
+      "LOG_c7d5e5cf",
+      "LOG_df9770e9",
+      "LOG_416711dc",
+      "LOG_dfecd67f",
+      "LOG_2bb4dfce",
+      "LOG_e98b4640",
+      "LOG_c589c708",
+      "LOG_23d1fe32",
+      "LOG_41eb4dc3",
+      "LOG_0c27930a",
+      "LOG_152939c0",
+      "LOG_26cf4025",
+      "LOG_539c93f0",
+      "LOG_448853c2",
+      "LOG_a1546075",
+      "LOG_5d0e1a07",
+      "LOG_a4e95383",
+      "LOG_dba766bb",
+      "LOG_3ff2405e",
+      "LOG_7dd0bfd2",
+      "LOG_f1bcdd09",
+      "LOG_9a1e1457",
+      "LOG_92ff014d",
+      "LOG_dd36767d",
+      "LOG_f5716d38",
+      "LOG_8f22504b",
+      "LOG_26a2b3b3",
+      "LOG_632bf635",
+      "LOG_a497114e",
+      "LOG_38890bab",
+      "LOG_0be820ce",
+      "LOG_f6f01db3",
+      "LOG_a7a82d85",
+      "LOG_a8c794da",
+      "LOG_884810b6",
+      "LOG_0615be59"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 57,
+      "memory": 77,
+      "latency_ms": 3954
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_033",
+    "origin_service": "payments-service",
+    "service": "payments-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_fe9a9fb2",
+      "LOG_776dd3ba",
+      "LOG_584c472e",
+      "LOG_01efd438",
+      "LOG_4cdd9f6d",
+      "LOG_a1883e34",
+      "LOG_5861179d",
+      "LOG_924666d7",
+      "LOG_391aa6de",
+      "LOG_d44c01b3",
+      "LOG_6482ced3",
+      "LOG_e1a80847",
+      "LOG_4a6f308c",
+      "LOG_777118f7",
+      "LOG_cd0700e5",
+      "LOG_887029ff",
+      "LOG_6fe05ca8",
+      "LOG_66cd6967",
+      "LOG_d54f67ec",
+      "LOG_c41b0bc7",
+      "LOG_42b865c9"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 63,
+      "memory": 83,
+      "latency_ms": 3827
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_034",
+    "origin_service": "orders-service",
+    "service": "api-gateway",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "api-gateway",
+      "orders-service",
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_56531810",
+      "LOG_9f5c91af",
+      "LOG_6e671c76",
+      "LOG_d7125640",
+      "LOG_66e7dd34",
+      "LOG_03ac3a76",
+      "LOG_f45d55d9",
+      "LOG_55ef8fe3",
+      "LOG_9141e3dd",
+      "LOG_c9212991",
+      "LOG_4e9c1a44",
+      "LOG_a4d09255",
+      "LOG_b0c004e7",
+      "LOG_3bf93264",
+      "LOG_81398f20",
+      "LOG_b7cebf22",
+      "LOG_a5f6632d",
+      "LOG_dca925b2",
+      "LOG_ce461b05",
+      "LOG_9192318e",
+      "LOG_b90c6d4f",
+      "LOG_eea6acba",
+      "LOG_9f9687ba"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 54,
+      "memory": 52,
+      "latency_ms": 4564
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_035",
+    "origin_service": "db-service",
+    "service": "api-gateway",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service",
+      "db-service",
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_ef5436d3",
+      "LOG_b8f225aa",
+      "LOG_fda9e554",
+      "LOG_69fe7e30",
+      "LOG_1b42bba7",
+      "LOG_ebcb3b02",
+      "LOG_4dfc4bdf",
+      "LOG_bd6e5eb8",
+      "LOG_9f51a46e",
+      "LOG_067dd1d4",
+      "LOG_e96df53f",
+      "LOG_22eb58b8",
+      "LOG_c4fc85bf",
+      "LOG_ab053aa7",
+      "LOG_3181f89c",
+      "LOG_8319154e",
+      "LOG_f09f9de1",
+      "LOG_99a8cf17",
+      "LOG_3200cc90",
+      "LOG_8697069d",
+      "LOG_cd61ae87",
+      "LOG_efc8d246",
+      "LOG_57b0e1a4",
+      "LOG_60b98dc2",
+      "LOG_c0fc2636",
+      "LOG_b56e8c51",
+      "LOG_e211f683",
+      "LOG_e8499576",
+      "LOG_8cf82435",
+      "LOG_5506d876",
+      "LOG_bc1a09c5",
+      "LOG_73f76813",
+      "LOG_2ebdfacb",
+      "LOG_c30c5462",
+      "LOG_f23d873e",
+      "LOG_d51284e4",
+      "LOG_661c774f",
+      "LOG_6d3b0fd1",
+      "LOG_dc5f4e8c",
+      "LOG_5fcc5535"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 63,
+      "memory": 71,
+      "latency_ms": 407
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_036",
+    "origin_service": "api-gateway",
+    "service": "cache-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service",
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_1f0df34a",
+      "LOG_3cf4e2b2",
+      "LOG_27cf844d",
+      "LOG_96d57a50",
+      "LOG_2341a24a",
+      "LOG_fbfbb32b",
+      "LOG_4bff6078",
+      "LOG_8eb12901",
+      "LOG_f79443b0",
+      "LOG_2b2b38c5",
+      "LOG_a17710f9",
+      "LOG_22f8fd3d",
+      "LOG_745284ff",
+      "LOG_1ce0fc6c",
+      "LOG_3dee014a",
+      "LOG_e41ae8ff",
+      "LOG_1500e765",
+      "LOG_9f3a95ea",
+      "LOG_6e43fc71",
+      "LOG_74ffa6af",
+      "LOG_1213d69c",
+      "LOG_029c3340",
+      "LOG_3444a707",
+      "LOG_cd349871",
+      "LOG_85228e86",
+      "LOG_89713c32",
+      "LOG_216e1fa4",
+      "LOG_5652d413",
+      "LOG_406bbd4d",
+      "LOG_ae670f60",
+      "LOG_ab36e4c9",
+      "LOG_ac37631d",
+      "LOG_3729cc62",
+      "LOG_2955fd6c",
+      "LOG_fb59ad8e",
+      "LOG_050088ec",
+      "LOG_46d4a2e3",
+      "LOG_df17fc87",
+      "LOG_796506fd",
+      "LOG_94a8b480",
+      "LOG_020469e0",
+      "LOG_9dbb26e9",
+      "LOG_5a036e8a",
+      "LOG_6b03bba4",
+      "LOG_fa69b203",
+      "LOG_8d6b1293",
+      "LOG_53c1f216",
+      "LOG_8d560b98",
+      "LOG_19f89191",
+      "LOG_e0a1447c"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 64,
+      "memory": 69,
+      "latency_ms": 2027
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_037",
+    "origin_service": "payments-service",
+    "service": "cache-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_9d50bf12",
+      "LOG_4f62a156",
+      "LOG_25f2de0e",
+      "LOG_d866b788",
+      "LOG_68bc5d4a",
+      "LOG_d6f31996",
+      "LOG_7fe40bd9",
+      "LOG_43d7b524",
+      "LOG_8864a6fc",
+      "LOG_6570a495",
+      "LOG_2ab3d130",
+      "LOG_4fb3c7b9",
+      "LOG_37988c11",
+      "LOG_9b6a24fe",
+      "LOG_2c2264f2",
+      "LOG_89a24533",
+      "LOG_0c420522",
+      "LOG_eda4833c",
+      "LOG_1f2c4337",
+      "LOG_c763ec5a",
+      "LOG_a213725a",
+      "LOG_9b66c99b",
+      "LOG_53133d37",
+      "LOG_210aed43",
+      "LOG_f46f8bd0",
+      "LOG_e08f432a"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 88,
+      "memory": 69,
+      "latency_ms": 2154
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_038",
+    "origin_service": "api-gateway",
+    "service": "api-gateway",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "db-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_7eb74272",
+      "LOG_66979b6c",
+      "LOG_47239fd7",
+      "LOG_1f92e57b",
+      "LOG_718bc85f",
+      "LOG_05b27a89",
+      "LOG_2861d90b",
+      "LOG_fb0e7ae9",
+      "LOG_63ae1abd",
+      "LOG_aa23d1b6",
+      "LOG_8252f3e6",
+      "LOG_9a04d787",
+      "LOG_9cc682db",
+      "LOG_f9122f97",
+      "LOG_8313e756",
+      "LOG_41a38519",
+      "LOG_24774676",
+      "LOG_ca3c86f4",
+      "LOG_3a7078f3",
+      "LOG_bb86e115",
+      "LOG_d02ee3d4",
+      "LOG_f747eb45",
+      "LOG_4eb0bdf5",
+      "LOG_39b658d1",
+      "LOG_3a2292e1",
+      "LOG_5e23e8f5",
+      "LOG_cb1ef74a",
+      "LOG_42731b2a",
+      "LOG_d2a313d0",
+      "LOG_44edbbca",
+      "LOG_54f5098b",
+      "LOG_a78e6750",
+      "LOG_16e143a2",
+      "LOG_e55be27a",
+      "LOG_43956748",
+      "LOG_c05e5266",
+      "LOG_47d0d4dd",
+      "LOG_0b04a8c8",
+      "LOG_313085d9",
+      "LOG_92f27118",
+      "LOG_86122ac2",
+      "LOG_621ad5c1",
+      "LOG_61441d40"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 88,
+      "memory": 94,
+      "latency_ms": 4271
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_039",
+    "origin_service": "cache-service",
+    "service": "orders-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "auth-service",
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_3b3e97d4",
+      "LOG_3dbca434",
+      "LOG_102a7b01",
+      "LOG_e236a844",
+      "LOG_9d4ef986",
+      "LOG_096780f7",
+      "LOG_db63a194",
+      "LOG_ff20d3eb",
+      "LOG_d833e5e9",
+      "LOG_dfc2165f",
+      "LOG_b73c1411",
+      "LOG_2b988e46",
+      "LOG_831f40ff",
+      "LOG_466b8f82",
+      "LOG_60820701",
+      "LOG_32f17ba0",
+      "LOG_cafa5a9f",
+      "LOG_a3b0e1dc",
+      "LOG_ffb20b5e",
+      "LOG_7b0f0630",
+      "LOG_47e8b75d",
+      "LOG_81ecbe6c",
+      "LOG_69002e4e",
+      "LOG_9d24b28f",
+      "LOG_71ed06da",
+      "LOG_ab823b44",
+      "LOG_71af0f78",
+      "LOG_70d2f65f",
+      "LOG_21714dce",
+      "LOG_e65d4a87",
+      "LOG_c49245cf",
+      "LOG_971b38ec",
+      "LOG_ba1c77b6",
+      "LOG_574439e0",
+      "LOG_c896e8ed",
+      "LOG_f7d1a59a",
+      "LOG_c3915d00",
+      "LOG_b7e79259",
+      "LOG_a5f6ae9f",
+      "LOG_a254537a",
+      "LOG_293be326",
+      "LOG_e5114fb1",
+      "LOG_f70f7f6a",
+      "LOG_1abebf40",
+      "LOG_3f839e94",
+      "LOG_13e3ed68",
+      "LOG_78e315b5",
+      "LOG_fe0b3d24",
+      "LOG_8a1d2815"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 92,
+      "memory": 58,
+      "latency_ms": 4146
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_040",
+    "origin_service": "cache-service",
+    "service": "auth-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "cache-service",
+      "db-service"
+    ],
+    "log_ids": [
+      "LOG_14a8455a",
+      "LOG_2d1538ea",
+      "LOG_c63711a9",
+      "LOG_16681d2a",
+      "LOG_4ac35252",
+      "LOG_68225550",
+      "LOG_6493b4a6",
+      "LOG_d438094d",
+      "LOG_66f4b1b3",
+      "LOG_aa7670cc",
+      "LOG_696c62ee",
+      "LOG_c422aeb9",
+      "LOG_fcfd6f3a",
+      "LOG_0d399158",
+      "LOG_acf0aafc",
+      "LOG_7cfb8189",
+      "LOG_2ac371dd",
+      "LOG_3dbe202d",
+      "LOG_c7c25a74",
+      "LOG_11e88ef1",
+      "LOG_eaa71e70",
+      "LOG_43f23682",
+      "LOG_7e284880",
+      "LOG_2f9f791f",
+      "LOG_77505097",
+      "LOG_35fedeb1",
+      "LOG_59306754",
+      "LOG_292716ad",
+      "LOG_9537de50",
+      "LOG_ad3a34b0",
+      "LOG_039dc78f",
+      "LOG_b01d88a3",
+      "LOG_e2acd164",
+      "LOG_4ff67146",
+      "LOG_26577184",
+      "LOG_e1fc0a66",
+      "LOG_993bd0f3",
+      "LOG_8f30b17f",
+      "LOG_1cba7c24"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 56,
+      "memory": 59,
+      "latency_ms": 1995
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_041",
+    "origin_service": "cache-service",
+    "service": "payments-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "payments-service",
+      "orders-service"
+    ],
+    "log_ids": [
+      "LOG_36c7f458",
+      "LOG_e669aaea",
+      "LOG_d644089c",
+      "LOG_350709ee",
+      "LOG_db4e5eb6",
+      "LOG_a2264f1b",
+      "LOG_7d40371c",
+      "LOG_95506561",
+      "LOG_2a3659c7",
+      "LOG_5cedbf8e",
+      "LOG_e55479ab",
+      "LOG_0f170827",
+      "LOG_39a0065a",
+      "LOG_548e5e73",
+      "LOG_934ab0da",
+      "LOG_83a0d415",
+      "LOG_42e5f5d7",
+      "LOG_648f4542",
+      "LOG_73e8afaf",
+      "LOG_6b2bf2c6",
+      "LOG_385dac54",
+      "LOG_adde4f81",
+      "LOG_aa087fe4",
+      "LOG_a28b6bd0",
+      "LOG_28451a80",
+      "LOG_5a52b2e2"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 89,
+      "memory": 75,
+      "latency_ms": 2891
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_042",
+    "origin_service": "db-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "cache-service",
+      "api-gateway"
+    ],
+    "log_ids": [
+      "LOG_d4f7189e",
+      "LOG_7a117eea",
+      "LOG_54885afe",
+      "LOG_0a913a1c",
+      "LOG_f80aa95d",
+      "LOG_fefb490c",
+      "LOG_ac720b9e",
+      "LOG_1253c55d",
+      "LOG_30339ba5",
+      "LOG_de989ad5",
+      "LOG_3c190fef",
+      "LOG_1c1bb932",
+      "LOG_ac9e6e2d",
+      "LOG_0c11ee70",
+      "LOG_aaabb4ec",
+      "LOG_b72ffb8d",
+      "LOG_509ca16a",
+      "LOG_88d75f53",
+      "LOG_63746ffd",
+      "LOG_5d8c6249",
+      "LOG_16626e70",
+      "LOG_4b69cdab",
+      "LOG_dbfabd46",
+      "LOG_b9e61250",
+      "LOG_64f390d2",
+      "LOG_f8469de4",
+      "LOG_4464a4ca",
+      "LOG_83063948",
+      "LOG_57bc8ee8",
+      "LOG_a9007510",
+      "LOG_1b355db7",
+      "LOG_968882e3",
+      "LOG_3723ca67",
+      "LOG_d97b1940",
+      "LOG_7a3341ad",
+      "LOG_56f8954b"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 75,
+      "memory": 63,
+      "latency_ms": 3854
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_043",
+    "origin_service": "payments-service",
+    "service": "cache-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "db-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_9d2d1736",
+      "LOG_63555f22",
+      "LOG_5785382e",
+      "LOG_a09ab17d",
+      "LOG_1eccdd83",
+      "LOG_c01f55a0",
+      "LOG_3a077e65",
+      "LOG_61f28ec0",
+      "LOG_5601e32d",
+      "LOG_5f59bd48",
+      "LOG_21914708",
+      "LOG_d1cfb908",
+      "LOG_c13967a1",
+      "LOG_9f766c95",
+      "LOG_ecab613d",
+      "LOG_1ebd1b29",
+      "LOG_b266dc8c",
+      "LOG_13cf0801",
+      "LOG_56260ba0",
+      "LOG_64c6be9f",
+      "LOG_fd7990fa",
+      "LOG_a13a945f",
+      "LOG_25594df9",
+      "LOG_fcaa8b64",
+      "LOG_dca3ad15",
+      "LOG_81c91504",
+      "LOG_c916c4f8",
+      "LOG_5d7bd0d0",
+      "LOG_ff09a0cd",
+      "LOG_85f85e61",
+      "LOG_a6052835",
+      "LOG_766f3e19",
+      "LOG_0c56c48d",
+      "LOG_1cef1cd4",
+      "LOG_e67287be",
+      "LOG_43791517",
+      "LOG_f4c76415",
+      "LOG_ce6b3f32",
+      "LOG_b2af87bd",
+      "LOG_3ee137a3",
+      "LOG_311d1c15"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 56,
+      "memory": 89,
+      "latency_ms": 2693
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_044",
+    "origin_service": "auth-service",
+    "service": "payments-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "payments-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_0793877c",
+      "LOG_23d2151c",
+      "LOG_9a81b346",
+      "LOG_9e40245f",
+      "LOG_51bfc27d",
+      "LOG_7c275d9e",
+      "LOG_315c21e6",
+      "LOG_27a317c6",
+      "LOG_b22b2b7b",
+      "LOG_9d3d6d6f",
+      "LOG_4bffc78f",
+      "LOG_88b3e4c2",
+      "LOG_4b954df9",
+      "LOG_6b9c0846",
+      "LOG_01e7b0a0",
+      "LOG_9825ae45",
+      "LOG_10d5204b",
+      "LOG_4e02a01c",
+      "LOG_01f5c68f",
+      "LOG_f1ee0a79",
+      "LOG_38c4954f",
+      "LOG_948b1ae5",
+      "LOG_e277157b",
+      "LOG_00eb34c4",
+      "LOG_9f959a6d",
+      "LOG_9844291c",
+      "LOG_d6dd38a1",
+      "LOG_e2d5d98a",
+      "LOG_04a9bf93",
+      "LOG_d3475d61",
+      "LOG_8004c36d",
+      "LOG_c78169d6"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 51,
+      "memory": 69,
+      "latency_ms": 3320
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_045",
+    "origin_service": "auth-service",
+    "service": "orders-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "ap-south-1",
+    "affected_services": [
+      "orders-service",
+      "db-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_16e6bf25",
+      "LOG_3d7cb4d6",
+      "LOG_7794d705",
+      "LOG_09261299",
+      "LOG_7eb60d07",
+      "LOG_e38b357a",
+      "LOG_b4de02ef",
+      "LOG_a870703b",
+      "LOG_daf58237",
+      "LOG_e093faf6",
+      "LOG_59d32930",
+      "LOG_4370e5b3",
+      "LOG_21aa9e8a",
+      "LOG_afb17ef9",
+      "LOG_814bf83e",
+      "LOG_b4f11477",
+      "LOG_6d023f91",
+      "LOG_006b9c8f",
+      "LOG_a55749b6",
+      "LOG_ee4fa153",
+      "LOG_458208b8",
+      "LOG_bdcb4b9d",
+      "LOG_3b2fb179",
+      "LOG_9fa0eed2",
+      "LOG_96fe0802",
+      "LOG_70fbd74a",
+      "LOG_fb720083",
+      "LOG_5c848faf",
+      "LOG_6e55ea25",
+      "LOG_ffa29a39",
+      "LOG_4de3a356"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 91,
+      "memory": 53,
+      "latency_ms": 4003
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_046",
+    "origin_service": "payments-service",
+    "service": "auth-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "cache-service"
+    ],
+    "log_ids": [
+      "LOG_d8700128",
+      "LOG_e82f8b5a",
+      "LOG_7e1c16d0",
+      "LOG_e004bbda",
+      "LOG_22bcd04e",
+      "LOG_17910e9b",
+      "LOG_403daf21",
+      "LOG_b3933955",
+      "LOG_ae784a46",
+      "LOG_479c1981",
+      "LOG_a07371ef",
+      "LOG_4b54a91c",
+      "LOG_8518c2e7",
+      "LOG_7c1db1ab",
+      "LOG_01f7650c",
+      "LOG_cbf0f005",
+      "LOG_5b30fd77",
+      "LOG_94874e9d",
+      "LOG_475b280f",
+      "LOG_1603aa99",
+      "LOG_4df53431",
+      "LOG_5edf5cbc",
+      "LOG_77bfa4fc",
+      "LOG_3cde34a2",
+      "LOG_dfe494c2",
+      "LOG_954fa578",
+      "LOG_47e32ced",
+      "LOG_ac6e036e",
+      "LOG_483fadc0",
+      "LOG_f475ac2d",
+      "LOG_f3227a0e",
+      "LOG_976a4a7c",
+      "LOG_b8c98d22"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "latency spike"
+      },
+      {
+        "t": 2,
+        "event": "packet loss"
+      },
+      {
+        "t": 5,
+        "event": "timeouts"
+      },
+      {
+        "t": 10,
+        "event": "instability"
+      }
+    ],
+    "metrics": {
+      "cpu": 50,
+      "memory": 66,
+      "latency_ms": 4325
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "network_issue",
+      "runbook_id": "RB_network_issue"
+    }
+  },
+  {
+    "incident_id": "INC_047",
+    "origin_service": "orders-service",
+    "service": "db-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "db-service",
+      "auth-service"
+    ],
+    "log_ids": [
+      "LOG_893839d5",
+      "LOG_536c2a52",
+      "LOG_53710407",
+      "LOG_f83f6c55",
+      "LOG_f6617794",
+      "LOG_1f4a42cd",
+      "LOG_ce521b54",
+      "LOG_2bc0894e",
+      "LOG_011a4303",
+      "LOG_8ac2a8da",
+      "LOG_61f66a6f",
+      "LOG_31f0aaee",
+      "LOG_c5686724",
+      "LOG_0b38f2db",
+      "LOG_11e4dcd5",
+      "LOG_85896021",
+      "LOG_d13987f9",
+      "LOG_690d6c37",
+      "LOG_fc323247",
+      "LOG_57237d6c",
+      "LOG_98f09ec3"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 74,
+      "memory": 93,
+      "latency_ms": 2470
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_048",
+    "origin_service": "auth-service",
+    "service": "api-gateway",
+    "severity": "warning",
+    "environment": "prod",
+    "region": "ap-south-1",
+    "affected_services": [
+      "api-gateway",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_a774d95e",
+      "LOG_0f6048d2",
+      "LOG_86ccd5b2",
+      "LOG_2619cc23",
+      "LOG_f6931d3d",
+      "LOG_e11ea9fd",
+      "LOG_6d91f709",
+      "LOG_12ce00a1",
+      "LOG_cd3baa98",
+      "LOG_15b56329",
+      "LOG_5ec99d92",
+      "LOG_6782eb83",
+      "LOG_576dca86",
+      "LOG_155a265e",
+      "LOG_1e956f66",
+      "LOG_b032151e",
+      "LOG_0fdeacc4",
+      "LOG_4691e911",
+      "LOG_c7502a86",
+      "LOG_a32daf4f",
+      "LOG_57fa6a36",
+      "LOG_6d908276",
+      "LOG_9f687abd",
+      "LOG_2d35538e"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 68,
+      "memory": 64,
+      "latency_ms": 2166
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  },
+  {
+    "incident_id": "INC_049",
+    "origin_service": "api-gateway",
+    "service": "orders-service",
+    "severity": "warning",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "auth-service",
+      "cache-service",
+      "payments-service"
+    ],
+    "log_ids": [
+      "LOG_2b2b2aaa",
+      "LOG_d12983dd",
+      "LOG_e6f3333c",
+      "LOG_94e22060",
+      "LOG_9f68b14e",
+      "LOG_35dfce14",
+      "LOG_f767593c",
+      "LOG_6ad61af5",
+      "LOG_45fb7c7c",
+      "LOG_ac85117e",
+      "LOG_7495efd6",
+      "LOG_8dc299b2",
+      "LOG_ef2fb21e",
+      "LOG_0f06da3b",
+      "LOG_46ca90ab",
+      "LOG_412bb37e",
+      "LOG_029fd641",
+      "LOG_43597f0a",
+      "LOG_7118fe4a",
+      "LOG_54982901",
+      "LOG_92d1b625"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "connections increase"
+      },
+      {
+        "t": 5,
+        "event": "pool saturation"
+      },
+      {
+        "t": 15,
+        "event": "timeouts"
+      },
+      {
+        "t": 30,
+        "event": "failure"
+      }
+    ],
+    "metrics": {
+      "cpu": 57,
+      "memory": 55,
+      "latency_ms": 4955
+    },
+    "possible_causes": [
+      "db_issue",
+      "network_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "db_issue",
+      "runbook_id": "RB_db_issue"
+    }
+  },
+  {
+    "incident_id": "INC_050",
+    "origin_service": "api-gateway",
+    "service": "db-service",
+    "severity": "critical",
+    "environment": "staging",
+    "region": "us-east-1",
+    "affected_services": [
+      "api-gateway"
+    ],
+    "log_ids": [
+      "LOG_5a016e45",
+      "LOG_47ac41b3",
+      "LOG_b200bac4",
+      "LOG_156b4d03",
+      "LOG_44925d5c",
+      "LOG_6d279370",
+      "LOG_20d2b66d",
+      "LOG_56364964",
+      "LOG_f40d7d16",
+      "LOG_9d66c121",
+      "LOG_4af48f52",
+      "LOG_5a314ffd",
+      "LOG_d883b3e9",
+      "LOG_96d6b6ad",
+      "LOG_fc7c7711",
+      "LOG_c607d78b",
+      "LOG_a09c13a0",
+      "LOG_2f5cb552",
+      "LOG_2c25d2cf",
+      "LOG_89f1e35c",
+      "LOG_ef8810ba"
+    ],
+    "event_timeline": [
+      {
+        "t": 0,
+        "event": "memory rising"
+      },
+      {
+        "t": 20,
+        "event": "GC pressure"
+      },
+      {
+        "t": 40,
+        "event": "OOM"
+      },
+      {
+        "t": 60,
+        "event": "crash"
+      }
+    ],
+    "metrics": {
+      "cpu": 86,
+      "memory": 87,
+      "latency_ms": 4202
+    },
+    "possible_causes": [
+      "network_issue",
+      "memory_issue"
+    ],
+    "ground_truth": {
+      "root_cause": "memory_issue",
+      "runbook_id": "RB_memory_issue"
+    }
+  }
+]

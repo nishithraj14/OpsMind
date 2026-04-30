@@ -1,0 +1,242 @@
+[
+  {
+    "incident_id": "INC_001",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.57,
+    "error_reason": "correct",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_002",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.8,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_003",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.79,
+    "error_reason": "correct",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_004",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.67,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_005",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.47,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_006",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.83,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_007",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.57,
+    "error_reason": "correct",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_008",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.86,
+    "error_reason": "correct",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_009",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.72,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_010",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.55,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_011",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.83,
+    "error_reason": "correct",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_012",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.41,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_013",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.47,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_014",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.57,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_015",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.51,
+    "error_reason": "correct",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_016",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.62,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_017",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.85,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_018",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.83,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "increase weight on DB error logs"
+  },
+  {
+    "incident_id": "INC_019",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.42,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_020",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.72,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_021",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.58,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_022",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.62,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_023",
+    "predicted_root_cause": "unknown",
+    "actual_root_cause": "unknown",
+    "confidence": 0.61,
+    "error_reason": "correct",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_024",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.45,
+    "error_reason": "correct",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_025",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.76,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "prioritize trace anomalies"
+  },
+  {
+    "incident_id": "INC_026",
+    "predicted_root_cause": "db_issue",
+    "actual_root_cause": "db_issue",
+    "confidence": 0.67,
+    "error_reason": "correct",
+    "improvement_action": "improve latency signal interpretation"
+  },
+  {
+    "incident_id": "INC_027",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.82,
+    "error_reason": "correct",
+    "improvement_action": "increase weight on DB error logs"
+  },
+  {
+    "incident_id": "INC_028",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.68,
+    "error_reason": "correct",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_029",
+    "predicted_root_cause": "memory_issue",
+    "actual_root_cause": "memory_issue",
+    "confidence": 0.63,
+    "error_reason": "correct",
+    "improvement_action": "reduce cache noise influence"
+  },
+  {
+    "incident_id": "INC_030",
+    "predicted_root_cause": "network_issue",
+    "actual_root_cause": "network_issue",
+    "confidence": 0.44,
+    "error_reason": "misinterpreted signals",
+    "improvement_action": "reduce cache noise influence"
+  }
+]

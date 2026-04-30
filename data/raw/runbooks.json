@@ -1,0 +1,20 @@
+[
+  {
+    "id": "RB_db_issue",
+    "service": "db-service",
+    "title": "DB Issue",
+    "content": "Check pool, queries"
+  },
+  {
+    "id": "RB_network_issue",
+    "service": "api-gateway",
+    "title": "Network Issue",
+    "content": "Check latency"
+  },
+  {
+    "id": "RB_memory_issue",
+    "service": "platform",
+    "title": "Memory Leak",
+    "content": "Heap dump"
+  }
+]
